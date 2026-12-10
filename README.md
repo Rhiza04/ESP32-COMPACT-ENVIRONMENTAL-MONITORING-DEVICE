@@ -101,11 +101,16 @@ The ESP32 collects data from both sensors independently. Measurements are displa
 
 **Security Notice:** Do not commit Wi-Fi passwords, private credentials, or unrestricted Firebase database rules. Configure appropriate Firebase authentication and database security rules before deploying this project publicly.
 
+## Web Dashboard
+
+The React dashboard lives in [`web/`](./web/). It reads the latest measurements from Firebase Realtime Database and
+plots DHT22 temperature and humidity history. To run it locally, follow the setup steps in [`web/README.md`](./web/README.md).
+The dashboard expects the `/Sensors` and `/SensorHistory` data written by the firmware.
+
 ## Future Improvements
 
 - Historical sensor data logging.
-- Real-time cloud dashboard.
-- Sensor data visualization and analytics.
+- Additional dashboard analytics and configurable monitoring intervals.
 - Configurable monitoring intervals.
 - Improved Wi-Fi reconnection and upload retry mechanisms.
 - Firebase authentication and database security rules.
